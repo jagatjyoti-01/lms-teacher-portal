@@ -51,7 +51,7 @@ export default function Process() {
       title: "Production of Recycled Products",
       description:
         "Manufacturing high-quality recycled plastic products ready for industrial reuse and export.",
-      image: serviceimage1,
+      image: serviceimage2,
       alt: "Patient using digital physiotherapy platform",
     },
     {
