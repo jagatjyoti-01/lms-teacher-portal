@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+
+.soft-input {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0; /* light professional border */
+  padding: 14px 16px;
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.soft-input:focus {
+  border-color: #93c5fd; /* light blue */
+  box-shadow: 0 0 0 3px #93c5fd33;
+}
